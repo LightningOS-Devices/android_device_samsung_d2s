@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2021 The infinityOS Project
+# Copyright (C) 2021 The lineageOS Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -15,9 +15,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_d2s.mk
+    $(LOCAL_DIR)/lineage_d2s.mk
 
 COMMON_LUNCH_CHOICES := \
-    infinity_d2s-eng \
-    infinity_d2s-user \
-    infinity_d2s-userdebug
+    lineage_d2s-eng \
+    lineage_d2s-user \
+    lineage_d2s-userdebug
